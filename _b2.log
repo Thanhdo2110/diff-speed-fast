@@ -1,0 +1,70 @@
+M 1 -1 INS xRem undefined xAdd -1 canR false canA true
+M 1 -1 after snake x -1 np 0 end? false
+M 1 1 DEL xRem -1 xAdd undefined canR true canA false
+M 1 1 after snake x 0 np -1 end? false
+M 2 -2 INS xRem undefined xAdd -1 canR false canA true
+M 2 -2 after snake x -1 np 1 end? false
+M 2 0 DEL xRem -1 xAdd 0 canR true canA true
+M 2 0 after snake x 0 np 0 end? false
+M 2 2 DEL xRem 0 xAdd undefined canR true canA false
+M 2 2 after snake x 1 np -1 end? false
+M 3 -3 INS xRem undefined xAdd -1 canR false canA true
+M 3 -3 after snake x -1 np 2 end? false
+M 3 -1 DEL xRem -1 xAdd 0 canR true canA true
+M 3 -1 after snake x 0 np 1 end? false
+M 3 1 DEL xRem 0 xAdd 1 canR true canA true
+M 3 1 after snake x 1 np 0 end? false
+M 3 3 DEL xRem 1 xAdd undefined canR true canA false
+M 3 3 after snake x 2 np -1 end? false
+M 4 -2 DEL xRem -1 xAdd 0 canR true canA true
+M 4 -2 after snake x 0 np 2 end? false
+M 4 0 DEL xRem 0 xAdd 1 canR true canA true
+M 4 0 after snake x 1 np 1 end? false
+M 4 2 DEL xRem 1 xAdd 2 canR true canA true
+M 4 2 after snake x 2 np 0 end? false
+M 4 4 DEL xRem 2 xAdd undefined canR true canA false
+M 4 4 after snake x 3 np -1 end? false
+M 5 -1 DEL xRem 0 xAdd 1 canR true canA true
+M 5 -1 after snake x 1 np 2 end? false
+M 5 1 DEL xRem 1 xAdd 2 canR true canA true
+M 5 1 after snake x 3 np 2 end? false
+M 5 3 DEL xRem 2 xAdd 3 canR true canA true
+M 5 3 after snake x 3 np 0 end? false
+M 5 5 DEL xRem 3 xAdd undefined canR true canA false
+M 5 5 after snake x 4 np -1 end? false
+M 6 0 DEL xRem 1 xAdd 3 canR true canA false
+M 6 0 after snake x 2 np 2 end? false
+M 6 2 DEL xRem 3 xAdd 3 canR true canA true
+M 6 2 after snake x 4 np 2 end? false
+M 6 4 DEL xRem 3 xAdd 4 canR true canA true
+M 6 4 after snake x 4 np 0 end? false
+M 6 6 DEL xRem 4 xAdd undefined canR true canA false
+M 6 6 after snake x 5 np -1 end? false
+M 7 1 DEL xRem 2 xAdd 4 canR true canA false
+M 7 1 after snake x 3 np 2 end? false
+M 7 3 DEL xRem 4 xAdd 4 canR true canA true
+M 7 3 after snake x 5 np 2 end? false
+M 7 5 DEL xRem 4 xAdd 5 canR true canA true
+M 7 5 after snake x 5 np 0 end? false
+M 7 7 DEL xRem 5 xAdd undefined canR true canA false
+M 7 7 after snake x 6 np -1 end? false
+M 8 2 DEL xRem 3 xAdd 5 canR true canA false
+M 8 2 after snake x 4 np 2 end? false
+M 8 4 DEL xRem 5 xAdd 5 canR true canA true
+M 8 4 after snake x 6 np 2 end? false
+M 8 6 DEL xRem 5 xAdd 6 canR true canA true
+M 8 6 after snake x 6 np 0 end? false
+M 8 8 DEL xRem 6 xAdd undefined canR true canA false
+M 8 8 after snake x 7 np -1 end? false
+M 9 3 DEL xRem 4 xAdd 6 canR true canA false
+M 9 3 after snake x 5 np 2 end? false
+M 9 5 DEL xRem 6 xAdd 6 canR true canA true
+M 9 5 after snake x 7 np 2 end? false
+M 9 7 DEL xRem 6 xAdd 7 canR true canA true
+M 9 7 after snake x 7 np 0 end? false
+M 9 9 DEL xRem 7 xAdd undefined canR true canA false
+M 9 9 after snake x 8 np -1 end? false
+M 10 4 DEL xRem 5 xAdd 7 canR true canA false
+M 10 4 after snake x 6 np 2 end? false
+M 10 6 DEL xRem 7 xAdd 7 canR true canA true
+M 10 6 after snake x 8 np 2 end? true
